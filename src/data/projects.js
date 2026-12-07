@@ -57,7 +57,7 @@ export const projectsData = [
     lessonsLearned:
       "Interdisciplinary collaboration between computer science and entrepreneurship research.",
     image: "/images/placeholder.jpg",
-    link: "https://github.com/RyanAella/kite-rework",
+    link: "https://github.com/HHN/Kite",
     rotation: -1,
   },
 ];

@@ -10,7 +10,7 @@
 
 ### Added
 
-- **KITE II Project Page**: New entry in the projects gallery linking to the `kite-rework` repository.
+- **KITE II Project Page**: New entry in the projects gallery linking to the `HHN/Kite` repository.
 
 ### Changed
 
