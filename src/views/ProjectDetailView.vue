@@ -15,7 +15,7 @@
 
       <div class="detail-grid">
         <div class="detail-main">
-          <img v-if="project.image" :src="project.image" class="main-img" />
+          <img v-if="project.image" :src="project.image" class="main-img" loading="lazy" />
           <div class="project-card">
             <h3>Lessons Learned</h3>
             <p>{{ project.lessonsLearned }}</p>
@@ -33,12 +33,22 @@
               :key="index"
               class="gallery-item"
             >
-              <img :src="img" alt="Project Screenshot" class="side-img" />
+              <img :src="img" alt="Project Screenshot" class="side-img" loading="lazy" />
             </div>
           </div>
           <a :href="project.link" target="_blank" class="btn">View on GitHub</a>
         </div>
       </div>
+    </section>
+  </div>
+  <div v-else class="content-flow subpage-mode">
+    <section style="transform: rotate(-1deg)">
+      <LineNumbers :count="4" />
+      <h2 class="heading">Project not found</h2>
+      <p style="font-size: 1.6rem; margin-bottom: 2rem">
+        This project does not exist (anymore).
+      </p>
+      <router-link to="/projects" class="btn">Back to Gallery</router-link>
     </section>
   </div>
 </template>

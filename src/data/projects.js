@@ -11,7 +11,7 @@ export const projectsData = [
     lessonsLearned:
       "Deep understanding of GPU parallelization and noise algorithms (Perlin vs. Simplex). Optimization of memory transfer between CPU and GPU.",
     image:
-      "/images/Prototyp-einer-noise-basierten-Geländegenerierung-mit-Unity-Compute-Shadern.png",
+      "/images/Prototyp-einer-noise-basierten-Geländegenerierung-mit-Unity-Compute-Shadern.webp",
     link: "https://github.com/RyanAella/Unity-ComputeShader-Terrain-Generator",
     rotation: 1,
   },
@@ -26,7 +26,7 @@ export const projectsData = [
     techStack: ["Unity", "C#", "AI (Behavior Trees)", "Procedural Mesh"],
     lessonsLearned:
       "Balancing complex ecological systems and managing large-scale agent simulations without performance drops.",
-    image: "/images/Nature-s-Symphony-Labor-Games-SS-23.png",
+    image: "/images/Nature-s-Symphony-Labor-Games-SS-23.webp",
     link: "https://github.com/RyanAella/ProceduralGeneration",
     rotation: -1,
   },
@@ -41,7 +41,7 @@ export const projectsData = [
     techStack: ["C#", "Algorithm Design", "Game Engines"],
     lessonsLearned:
       "Implementing custom tile-mapping systems and refining biome transition logic for aesthetic results.",
-    image: "/images/2D-World-Generator-GameEngines-WS-22-23.png",
+    image: "/images/2D-World-Generator-GameEngines-WS-22-23.webp",
     link: "https://github.com/RyanAella/2D-World-Generator",
     rotation: 1,
   },
@@ -56,7 +56,7 @@ export const projectsData = [
     techStack: ["AI", "Web", "Research"],
     lessonsLearned:
       "Interdisciplinary collaboration between computer science and entrepreneurship research.",
-    image: "/images/kite-ii-placeholder.png",
+    image: "/images/kite-ii-placeholder.webp",
     link: "https://github.com/HHN/Kite",
     rotation: -1,
   },

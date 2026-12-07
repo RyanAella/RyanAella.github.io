@@ -5,7 +5,14 @@
     </div>
     <router-link to="/" class="logo">Rebecca <span>Biebl</span></router-link>
 
-    <i class="bx bx-menu" id="menu-icon" @click="isMenuOpen = !isMenuOpen"></i>
+    <button
+      class="menu-btn"
+      :aria-label="isMenuOpen ? 'Close menu' : 'Open menu'"
+      :aria-expanded="isMenuOpen"
+      @click="isMenuOpen = !isMenuOpen"
+    >
+      <i class="bx bx-menu" id="menu-icon"></i>
+    </button>
 
     <nav class="navbar" :class="{ active: isMenuOpen }">
       <router-link v-for="item in navItems" :key="item.path" :to="item.path">

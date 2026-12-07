@@ -1,5 +1,23 @@
 # Portfolio/Website
 
+## [0.2.3] - 2026-10-02
+
+### Added
+
+- **SEO & Meta**: Real page title, meta description, Open-Graph tags and an SVG favicon.
+- **Blog**: Blog page now renders the posts from `src/data/blog.js` instead of a static "coming soon".
+- **README**: Setup and deployment instructions for the repository.
+- **Dependabot**: Weekly npm dependency updates via `.github/dependabot.yml`.
+
+### Changed
+
+- **Images**: Project/blog images converted to WebP (~2.4 MB → ~200 KB) with lazy loading.
+
+### Fixed
+
+- **Project Detail**: Unknown project IDs now show a "Project not found" page with a link back to the gallery.
+- **Accessibility**: Mobile menu is now a real `<button>` with `aria-label`/`aria-expanded`.
+
 ## [0.2.2] - 2026-10-02
 
 ### Fixed

@@ -86,6 +86,13 @@ span {
   border-bottom: 1px solid var(--main-color);
 }
 
+.menu-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
 #menu-icon {
   font-size: 3.6rem;
   color: var(--main-color);
