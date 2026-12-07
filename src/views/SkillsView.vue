@@ -21,7 +21,9 @@
         &nbsp;&nbsp;<span style="color: var(--main-color)">const</span> Web =
         [<span style="color: var(--bread)">'HTML5'</span>,
         <span style="color: var(--bread)">'CSS3'</span>,
-        <span style="color: var(--bread)">'JavaScript (ES6+)'</span>];<br />
+        <span style="color: var(--bread)">'JavaScript (ES6+)'</span>,
+        <span style="color: var(--bread)">'Vue 3'</span>,
+        <span style="color: var(--bread)">'Vite'</span>];<br />
         }
       </div>
 
@@ -72,6 +74,9 @@ const tags = [
   "C/C++",
   "Java",
   "Python",
+  "Vue 3",
+  "Vite",
+  "GitHub Pages",
   "Git",
   "LaTeX",
   "Scrum",

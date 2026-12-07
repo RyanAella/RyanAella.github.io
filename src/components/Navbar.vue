@@ -20,6 +20,7 @@ import { ref } from "vue";
 
 const isMenuOpen = ref(false);
 const navItems = [
+  { name: "Home", path: "/" },
   { name: "About", path: "/about" },
   { name: "Projects", path: "/projects" },
   { name: "Skills", path: "/skills" },

@@ -1,5 +1,23 @@
 # Portfolio/Website
 
+## [0.2.2] - 2026-10-02
+
+### Fixed
+
+- **Deployment Workflow**: Trigger branch corrected from `main` to `master` so pushes actually deploy to GitHub Pages.
+- **Broken Images**: Removed references to non-existent gallery images in `projects.js`; blog image now points to an existing asset.
+- **Navigation**: Added missing "Home" menu item.
+
+### Added
+
+- **KITE II Project Page**: New entry in the projects gallery linking to the `kite-rework` repository.
+
+### Changed
+
+- **Dependencies**: Upgraded to Vue 3.5, vue-router 4.6, Vite 7 and @vitejs/plugin-vue 6; boxicons now bundled via npm instead of the unpkg CDN.
+- **Skills**: Web stack now lists Vue 3, Vite and GitHub Pages.
+- **Cleanup**: Removed unused Jekyll leftovers (`_config.yml`, `_posts/`); package version aligned with this changelog (0.2.2).
+
 ## [0.2.1] - 2025-07-10
 
 ### Fixed
