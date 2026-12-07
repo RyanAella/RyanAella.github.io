@@ -23,7 +23,7 @@
           class="projects-box"
           :style="{ transform: `rotate(${project.rotation}deg) translateZ(0)` }"
         >
-          <img :src="project.image" :alt="project.title" />
+          <img v-if="project.image" :src="project.image" :alt="project.title" />
           <div class="projects-info">
             <h4>{{ project.title }}</h4>
             <p>{{ project.description }}</p>

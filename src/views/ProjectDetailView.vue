@@ -15,7 +15,7 @@
 
       <div class="detail-grid">
         <div class="detail-main">
-          <img :src="project.image" class="main-img" />
+          <img v-if="project.image" :src="project.image" class="main-img" />
           <div class="project-card">
             <h3>Lessons Learned</h3>
             <p>{{ project.lessonsLearned }}</p>

@@ -56,7 +56,7 @@ export const projectsData = [
     techStack: ["AI", "Web", "Research"],
     lessonsLearned:
       "Interdisciplinary collaboration between computer science and entrepreneurship research.",
-    image: "/images/placeholder.jpg",
+    image: "/images/kite-ii-placeholder.png",
     link: "https://github.com/HHN/Kite",
     rotation: -1,
   },
